@@ -1,13 +1,30 @@
-// Update this page (the content is just a fallback if you fail to update the page)
+import { useState, useCallback } from "react";
+import { AnimatePresence } from "framer-motion";
+import LoadingScreen from "@/components/LoadingScreen";
+import Navbar from "@/components/Navbar";
+import HeroSection from "@/components/HeroSection";
 
 const Index = () => {
+  const [loading, setLoading] = useState(true);
+
+  const handleComplete = useCallback(() => setLoading(false), []);
+
   return (
-    <div className="flex min-h-screen items-center justify-center bg-background">
-      <div className="text-center">
-        <h1 className="mb-4 text-4xl font-bold">Welcome to Your Blank App</h1>
-        <p className="text-xl text-muted-foreground">Start building your amazing project here!</p>
+    <>
+      <AnimatePresence mode="wait">
+        {loading && <LoadingScreen onComplete={handleComplete} />}
+      </AnimatePresence>
+
+      <div
+        className="transition-opacity duration-500 ease-out"
+        style={{ opacity: loading ? 0 : 1 }}
+      >
+        <Navbar />
+        <HeroSection />
+        {/* Additional sections can be added here */}
+        <div className="h-screen bg-bg" />
       </div>
-    </div>
+    </>
   );
 };
 
