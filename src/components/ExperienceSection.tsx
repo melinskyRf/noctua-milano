@@ -1,6 +1,6 @@
 import { useScrollReveal } from "@/hooks/use-scroll-reveal";
-import interiorImg from "@/assets/interior-1.jpg";
-import wineImg from "@/assets/wine.jpg";
+import privateDiningImg from "@/assets/private-dining.jpg";
+import wineCellarImg from "@/assets/wine-cellar.jpg";
 
 const ExperienceSection = () => {
   const { ref: headerRef, isVisible: headerVisible } = useScrollReveal(0.1);
@@ -32,11 +32,11 @@ const ExperienceSection = () => {
           {/* Images side */}
           <div className="space-y-4">
             <div className="relative aspect-[16/10] rounded-sm overflow-hidden">
-              <img src={interiorImg} alt="Noctua private dining room" className="w-full h-full object-cover" />
+              <img src={privateDiningImg} alt="Noctua private dining room" className="w-full h-full object-cover" />
               <div className="absolute inset-0 bg-bg/10" />
             </div>
             <div className="relative aspect-[16/7] rounded-sm overflow-hidden">
-              <img src={wineImg} alt="Sommelier curating the wine selection" className="w-full h-full object-cover" />
+              <img src={wineCellarImg} alt="Wine cellar with aged bottles" className="w-full h-full object-cover" />
               <div className="absolute inset-0 bg-bg/10" />
             </div>
           </div>
