@@ -8,6 +8,7 @@ import dishTuna from "@/assets/dish-tuna.jpg";
 import dishRisotto from "@/assets/dish-risotto.jpg";
 import dishTatin from "@/assets/dish-tatin.jpg";
 import { useScrollReveal } from "@/hooks/use-scroll-reveal";
+import { useParallax } from "@/hooks/use-parallax";
 
 const images = [
   { src: dish1, alt: "Truffle spaghettini with gold leaf", span: "col-span-1 row-span-1" },
@@ -20,6 +21,28 @@ const images = [
   { src: dishRisotto, alt: "White truffle risotto", span: "col-span-1 row-span-1" },
   { src: dishTatin, alt: "Tarte tatin with ice cream", span: "col-span-1 row-span-1" },
 ];
+
+const ParallaxImage = ({ src, alt, span, index, gridVisible }: { src: string; alt: string; span: string; index: number; gridVisible: boolean }) => {
+  const { ref, offset } = useParallax(0.08 + (index % 3) * 0.04);
+
+  return (
+    <div
+      ref={ref}
+      className={`${span} overflow-hidden rounded-sm group cursor-pointer relative transition-all duration-700 ease-out ${
+        gridVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+      }`}
+      style={{ transitionDelay: gridVisible ? `${index * 80}ms` : "0ms" }}
+    >
+      <img
+        src={src}
+        alt={alt}
+        className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 scale-110"
+        style={{ transform: `translateY(${offset * 0.5}px) scale(1.1)` }}
+      />
+      <div className="absolute inset-0 bg-bg/0 group-hover:bg-bg/20 transition-colors duration-500" />
+    </div>
+  );
+};
 
 const GallerySection = () => {
   const { ref: headerRef, isVisible: headerVisible } = useScrollReveal(0.1);
@@ -47,20 +70,14 @@ const GallerySection = () => {
           className="grid grid-cols-2 md:grid-cols-3 gap-3 md:gap-4 auto-rows-[250px] md:auto-rows-[300px]"
         >
           {images.map((img, i) => (
-            <div
+            <ParallaxImage
               key={i}
-              className={`${img.span} overflow-hidden rounded-sm group cursor-pointer relative transition-all duration-700 ease-out ${
-                gridVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
-              }`}
-              style={{ transitionDelay: gridVisible ? `${i * 80}ms` : "0ms" }}
-            >
-              <img
-                src={img.src}
-                alt={img.alt}
-                className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
-              />
-              <div className="absolute inset-0 bg-bg/0 group-hover:bg-bg/20 transition-colors duration-500" />
-            </div>
+              src={img.src}
+              alt={img.alt}
+              span={img.span}
+              index={i}
+              gridVisible={gridVisible}
+            />
           ))}
         </div>
       </div>

@@ -23,7 +23,7 @@ const Navbar = () => {
         <div className="p-[2px] rounded-full gradient-accent mr-1 group cursor-pointer">
           <div className="w-9 h-9 rounded-full bg-surface flex items-center justify-center transition-transform duration-300 group-hover:scale-110">
             <span className="font-display italic text-[13px] tracking-tighter text-text">
-              RS
+              NC
             </span>
           </div>
         </div>

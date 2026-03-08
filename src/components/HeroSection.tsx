@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import gsap from "gsap";
 
 const ROLES = ["Modern", "Italian", "Luxury", "Signature"];
-const VIDEO_URL = "https://videos.pexels.com/video-files/3298572/3298572-uhd_2560_1440_30fps.mp4";
+const VIDEO_URL = "https://videos.pexels.com/video-files/4253193/4253193-uhd_2560_1440_25fps.mp4";
 
 const HeroSection = () => {
   const heroRef = useRef<HTMLDivElement>(null);
@@ -48,17 +48,18 @@ const HeroSection = () => {
         className="absolute top-1/2 left-1/2 min-w-full min-h-full -translate-x-1/2 -translate-y-1/2 object-cover"
         src={VIDEO_URL}
       />
-      <div className="absolute inset-0 bg-bg/20" />
+      <div className="absolute inset-0 bg-bg/30" />
       <div className="absolute inset-x-0 bottom-0 h-48 bg-gradient-to-t from-bg to-transparent" />
+      <div className="absolute inset-x-0 top-0 h-32 bg-gradient-to-b from-bg/50 to-transparent" />
 
       {/* Content */}
       <div className="relative z-10 flex flex-col items-center px-4">
         <span className="blur-in text-xs text-muted uppercase tracking-[0.3em] mb-8">
-          COLLECTION '26
+          EST. 2019 — FINE DINING
         </span>
 
         <h1 className="name-reveal text-6xl md:text-8xl lg:text-9xl font-display italic leading-[0.9] tracking-tight text-text mb-6">
-          Aurelio
+          Noctua
         </h1>
 
         <p className="blur-in text-lg md:text-xl text-text/90 mb-4">
@@ -70,19 +71,17 @@ const HeroSection = () => {
         </p>
 
         <p className="blur-in text-sm md:text-base text-muted leading-relaxed max-w-md mb-12">
-          Where culinary artistry meets unforgettable dining. Every plate is
-          crafted with passion, precision, and the finest ingredients.
+          Where culinary artistry meets unforgettable moments. Every plate is
+          crafted with passion, precision, and the finest seasonal ingredients.
         </p>
 
         <div className="blur-in flex gap-4">
-          {/* View Menu */}
           <div className="relative group">
             <span className="absolute inset-0 -m-[2px] rounded-full gradient-accent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
             <span className="relative block px-7 py-3.5 bg-text text-bg text-sm rounded-full cursor-pointer transition-transform duration-200 hover:scale-105">
               View Menu
             </span>
           </div>
-          {/* Reserve Table */}
           <div className="relative group">
             <span className="absolute inset-0 -m-[2px] rounded-full gradient-accent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
             <span className="relative block px-7 py-3.5 bg-bg text-text text-sm rounded-full border-2 border-stroke cursor-pointer transition-transform duration-200 hover:scale-105">
