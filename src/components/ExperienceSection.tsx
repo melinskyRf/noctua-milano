@@ -29,17 +29,16 @@ const ExperienceSection = () => {
             contentVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"
           }`}
         >
-          {/* Video side */}
-          <div className="relative aspect-[4/3] rounded-sm overflow-hidden">
-            <video
-              autoPlay
-              muted
-              loop
-              playsInline
-              className="w-full h-full object-cover"
-              src="https://videos.pexels.com/video-files/4253193/4253193-uhd_2560_1440_25fps.mp4"
-            />
-            <div className="absolute inset-0 bg-bg/10" />
+          {/* Images side */}
+          <div className="space-y-4">
+            <div className="relative aspect-[16/10] rounded-sm overflow-hidden">
+              <img src={interiorImg} alt="Noctua private dining room" className="w-full h-full object-cover" />
+              <div className="absolute inset-0 bg-bg/10" />
+            </div>
+            <div className="relative aspect-[16/7] rounded-sm overflow-hidden">
+              <img src={wineImg} alt="Sommelier curating the wine selection" className="w-full h-full object-cover" />
+              <div className="absolute inset-0 bg-bg/10" />
+            </div>
           </div>
 
           {/* Features */}
