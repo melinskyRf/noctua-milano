@@ -26,6 +26,9 @@
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
+  html {
+    scroll-behavior: smooth;
+  }
   .font-display {
     font-family: var(--font-display);
     font-style: italic;

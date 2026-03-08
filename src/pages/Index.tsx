@@ -23,17 +23,17 @@ const Index = () => {
       </AnimatePresence>
 
       <div
-        className="transition-opacity duration-500 ease-out"
+        className="transition-opacity duration-500 ease-out scroll-smooth"
         style={{ opacity: loading ? 0 : 1 }}
       >
         <Navbar />
-        <HeroSection />
+        <div id="hero"><HeroSection /></div>
         <AboutSection />
         <ExperienceSection />
-        <MenuSection />
-        <GallerySection />
+        <div id="menu"><MenuSection /></div>
+        <div id="gallery"><GallerySection /></div>
         <TestimonialsSection />
-        <ReservationsSection />
+        <div id="reservations"><ReservationsSection /></div>
         <Footer />
       </div>
     </>
