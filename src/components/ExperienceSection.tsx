@@ -1,6 +1,6 @@
 import { useScrollReveal } from "@/hooks/use-scroll-reveal";
-import interiorImg from "@/assets/interior-1.jpg";
-import wineImg from "@/assets/wine.jpg";
+import privateDiningImg from "@/assets/private-dining.jpg";
+import wineCellarImg from "@/assets/wine-cellar.jpg";
 
 const ExperienceSection = () => {
   const { ref: headerRef, isVisible: headerVisible } = useScrollReveal(0.1);
