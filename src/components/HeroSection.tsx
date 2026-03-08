@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import gsap from "gsap";
 
 const ROLES = ["Modern", "Italian", "Luxury", "Signature"];
-const VIDEO_URL = "https://videos.pexels.com/video-files/3195394/3195394-uhd_2560_1440_25fps.mp4";
+const VIDEO_URL = "https://videos.pexels.com/video-files/3298572/3298572-uhd_2560_1440_30fps.mp4";
 
 const HeroSection = () => {
   const heroRef = useRef<HTMLDivElement>(null);
