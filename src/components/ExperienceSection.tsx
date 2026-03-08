@@ -36,7 +36,7 @@ const ExperienceSection = () => {
               <div className="absolute inset-0 bg-bg/10" />
             </div>
             <div className="relative aspect-[16/7] rounded-sm overflow-hidden">
-              <img src={wineImg} alt="Sommelier curating the wine selection" className="w-full h-full object-cover" />
+              <img src={wineCellarImg} alt="Wine cellar with aged bottles" className="w-full h-full object-cover" />
               <div className="absolute inset-0 bg-bg/10" />
             </div>
           </div>
