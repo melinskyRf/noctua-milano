@@ -1,7 +1,16 @@
+import { useScrollReveal } from "@/hooks/use-scroll-reveal";
+
 const Footer = () => {
+  const { ref, isVisible } = useScrollReveal(0.1);
+
   return (
     <footer className="bg-surface border-t border-stroke">
-      <div className="max-w-7xl mx-auto px-6 md:px-12 py-20">
+      <div
+        ref={ref}
+        className={`max-w-7xl mx-auto px-6 md:px-12 py-20 transition-all duration-1000 ease-out ${
+          isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+        }`}
+      >
         <div className="grid md:grid-cols-4 gap-12 md:gap-8 mb-16">
           {/* Brand */}
           <div className="md:col-span-1">
