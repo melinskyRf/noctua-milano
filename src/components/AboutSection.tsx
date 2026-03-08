@@ -1,21 +1,39 @@
 import chefImg from "@/assets/chef-1.jpg";
 import interiorImg from "@/assets/interior-1.jpg";
+import { useScrollReveal } from "@/hooks/use-scroll-reveal";
 
 const AboutSection = () => {
+  const { ref: headerRef, isVisible: headerVisible } = useScrollReveal(0.1);
+  const { ref: imagesRef, isVisible: imagesVisible } = useScrollReveal(0.1);
+  const { ref: textRef, isVisible: textVisible } = useScrollReveal(0.1);
+  const { ref: statsRef, isVisible: statsVisible } = useScrollReveal(0.2);
+
   return (
     <section className="relative py-32 px-6 md:px-12 bg-bg overflow-hidden">
       <div className="max-w-7xl mx-auto">
         {/* Section label */}
-        <span className="text-xs text-muted uppercase tracking-[0.3em] mb-4 block">
-          Our Story
-        </span>
-        <h2 className="text-4xl md:text-6xl lg:text-7xl font-display italic text-text leading-[0.95] mb-16">
-          Where passion<br />meets precision.
-        </h2>
+        <div
+          ref={headerRef}
+          className={`transition-all duration-1000 ease-out ${
+            headerVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+          }`}
+        >
+          <span className="text-xs text-muted uppercase tracking-[0.3em] mb-4 block">
+            Our Story
+          </span>
+          <h2 className="text-4xl md:text-6xl lg:text-7xl font-display italic text-text leading-[0.95] mb-16">
+            Where passion<br />meets precision.
+          </h2>
+        </div>
 
         <div className="grid md:grid-cols-2 gap-12 md:gap-20 items-center">
           {/* Left: images */}
-          <div className="relative">
+          <div
+            ref={imagesRef}
+            className={`relative transition-all duration-1000 delay-200 ease-out ${
+              imagesVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-12"
+            }`}
+          >
             <div className="relative z-10">
               <img
                 src={interiorImg}
@@ -33,7 +51,12 @@ const AboutSection = () => {
           </div>
 
           {/* Right: text */}
-          <div className="md:pl-8 pt-16 md:pt-0">
+          <div
+            ref={textRef}
+            className={`md:pl-8 pt-16 md:pt-0 transition-all duration-1000 delay-300 ease-out ${
+              textVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-12"
+            }`}
+          >
             <p className="text-muted leading-relaxed mb-6 text-sm md:text-base">
               Nestled in the heart of the city, Aurelio represents the pinnacle of contemporary fine dining. Founded by Chef Marco Aurelio in 2018, our restaurant has become a destination for those who seek an extraordinary culinary journey.
             </p>
@@ -41,7 +64,12 @@ const AboutSection = () => {
               Every dish is a conversation between tradition and innovation — seasonal ingredients sourced from local artisan producers, transformed through techniques honed over decades. We don't just serve meals; we create memories that linger long after the last bite.
             </p>
 
-            <div className="grid grid-cols-3 gap-8 border-t border-stroke pt-10">
+            <div
+              ref={statsRef}
+              className={`grid grid-cols-3 gap-8 border-t border-stroke pt-10 transition-all duration-1000 delay-500 ease-out ${
+                statsVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+              }`}
+            >
               <div>
                 <span className="text-3xl md:text-4xl font-display italic text-text">12</span>
                 <p className="text-xs text-muted uppercase tracking-wider mt-1">Years</p>
