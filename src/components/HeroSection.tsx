@@ -46,15 +46,6 @@ const HeroSection = () => {
         alt=""
         className="absolute inset-0 w-full h-full object-cover"
       />
-      {/* Video overlay */}
-      <video
-        autoPlay
-        muted
-        loop
-        playsInline
-        className="absolute top-1/2 left-1/2 min-w-full min-h-full -translate-x-1/2 -translate-y-1/2 object-cover opacity-40 mix-blend-luminosity"
-        src={VIDEO_URL}
-      />
       <div className="absolute inset-0 bg-bg/40" />
       <div className="absolute inset-x-0 bottom-0 h-48 bg-gradient-to-t from-bg to-transparent" />
       <div className="absolute inset-x-0 top-0 h-32 bg-gradient-to-b from-bg/50 to-transparent" />
