@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import gsap from "gsap";
+import restaurantBg from "@/assets/restaurant-bg.jpg";
 
 const ROLES = ["Modern", "Italian", "Luxury", "Signature"];
 const VIDEO_URL = "https://videos.pexels.com/video-files/4253193/4253193-uhd_2560_1440_25fps.mp4";
