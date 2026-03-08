@@ -3,6 +3,11 @@ import { AnimatePresence } from "framer-motion";
 import LoadingScreen from "@/components/LoadingScreen";
 import Navbar from "@/components/Navbar";
 import HeroSection from "@/components/HeroSection";
+import AboutSection from "@/components/AboutSection";
+import MenuSection from "@/components/MenuSection";
+import GallerySection from "@/components/GallerySection";
+import ReservationsSection from "@/components/ReservationsSection";
+import Footer from "@/components/Footer";
 
 const Index = () => {
   const [loading, setLoading] = useState(true);
@@ -21,8 +26,11 @@ const Index = () => {
       >
         <Navbar />
         <HeroSection />
-        {/* Additional sections can be added here */}
-        <div className="h-screen bg-bg" />
+        <AboutSection />
+        <MenuSection />
+        <GallerySection />
+        <ReservationsSection />
+        <Footer />
       </div>
     </>
   );
