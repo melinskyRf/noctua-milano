@@ -5,7 +5,9 @@ import Navbar from "@/components/Navbar";
 import HeroSection from "@/components/HeroSection";
 import AboutSection from "@/components/AboutSection";
 import MenuSection from "@/components/MenuSection";
+import ExperienceSection from "@/components/ExperienceSection";
 import GallerySection from "@/components/GallerySection";
+import TestimonialsSection from "@/components/TestimonialsSection";
 import ReservationsSection from "@/components/ReservationsSection";
 import Footer from "@/components/Footer";
 
@@ -27,8 +29,10 @@ const Index = () => {
         <Navbar />
         <HeroSection />
         <AboutSection />
+        <ExperienceSection />
         <MenuSection />
         <GallerySection />
+        <TestimonialsSection />
         <ReservationsSection />
         <Footer />
       </div>

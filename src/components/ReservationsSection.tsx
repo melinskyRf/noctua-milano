@@ -7,7 +7,6 @@ const ReservationsSection = () => {
 
   return (
     <section className="relative py-32 px-6 md:px-12 overflow-hidden">
-      {/* Background image */}
       <div className="absolute inset-0">
         <img src={wineImg} alt="" className="w-full h-full object-cover" />
         <div className="absolute inset-0 bg-bg/80 backdrop-blur-sm" />
@@ -27,7 +26,7 @@ const ReservationsSection = () => {
             Reserve your table.
           </h2>
           <p className="text-muted text-sm md:text-base max-w-lg mx-auto leading-relaxed mb-12">
-            Join us for an unforgettable evening. We recommend booking at least two weeks in advance for weekend dining. Private dining rooms available for special occasions.
+            Join us for an unforgettable evening at Noctua. We recommend booking at least two weeks in advance for weekend dining. Private dining rooms available for special occasions.
           </p>
         </div>
 
@@ -45,7 +44,7 @@ const ReservationsSection = () => {
           <div className="bg-surface/80 backdrop-blur-md border border-stroke rounded-sm p-6 text-left">
             <span className="text-xs text-muted uppercase tracking-wider">Dinner</span>
             <p className="text-text text-sm mt-2">Tuesday — Saturday</p>
-            <p className="text-muted text-sm">19:00 — 22:30</p>
+            <p className="text-muted text-sm">19:00 — 23:00</p>
           </div>
         </div>
 
@@ -61,10 +60,10 @@ const ReservationsSection = () => {
             </span>
           </div>
           <a
-            href="tel:+1234567890"
+            href="tel:+390287654321"
             className="text-sm text-muted hover:text-text transition-colors duration-200"
           >
-            or call +1 (234) 567-890
+            or call +39 02 8765 4321
           </a>
         </div>
       </div>
