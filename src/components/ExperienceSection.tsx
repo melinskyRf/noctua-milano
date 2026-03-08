@@ -1,4 +1,5 @@
 import { useScrollReveal } from "@/hooks/use-scroll-reveal";
+import interiorImg from "@/assets/interior-1.jpg";
 import wineImg from "@/assets/wine.jpg";
 
 const ExperienceSection = () => {
